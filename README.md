@@ -385,4 +385,4 @@ In order to use a new process we will essentially need to do 2 things:
 
 In order to compare to the previous run make a backup copy of the rep directory with an alternate name and run the sta.tcl script after applying these modifications.
 
-Now compare the rep/final_timing.rep report. Is the critical path the same or similar? Has the slack for this critical path changed or stayed the same?
+Now compare the rep/worst_max_path.rpt reports. Is the critical path the same or similar? Has the slack for this critical path changed or stayed the same?
