@@ -10,6 +10,14 @@ Throughout the lab, you will also gain experience with the TCL scripting languag
 
 You are required to produce a lab report that documents the actions and experiments described in this guide. Present the results of your experiments using text, screenshots, or any other appropriate media.
 
+## A note on AI
+
+The recent emergence of advanced language models has provided us with tools capable of performing at a level comparable to that of experienced professionals in many fields, and IC design is no exception. LLMs can solve many, if not most, of the exercises presented in these labs.
+
+However, I would like to encourage you to reflect carefully on the costs and benefits of using LLMs to complete these exercises. The purpose of these labs is to help you learn new concepts and develop practical skills. Outsourcing this learning process to an LLM may leave you with an excellent lab report but little actual understanding of the subject.
+
+Consider carefully whether this is how you want to prepare yourself for the challenges you will face throughout your professional career.
+
 ## Evaluation rubric
 
 The following breakdown shows how each section of this lab contributes to the overall marks:
@@ -131,12 +139,6 @@ You can find the RTL code for the FIFO [here](sync_fifo/rtl/sync_fifo.v). It wil
 
 ## Tempus introduction
 
-We will first execute the config_cadence.sh script to add the Cadence tools to the system path:
-
-```console
-> source config_cadence.sh
-```
-
 Now we are ready to launch Tempus, the Static Timing Analysis (STA) tool from Cadence. cd into the sync_fifo/sta/run folder of the lab and execute the tempus command:
 
 ```console
@@ -179,7 +181,7 @@ We will manually set those variables in order to run the load_design script. Typ
 
 ```console
 > set BLOCK_NAME "sync_fifo"
-> set LIB_PATH "/cadence_pdk/xfab/XKIT/x_all/cadence/XFAB_Digital_Power_RefKit-cadence/v1_3_1/pdk/xh018/diglibs/D_CELLS_JIHD/v4_1/liberty_LPMOS/v4_1_1/PVT_1_80V_range/D_CELLS_JIHD_LPMOS_slow_1_62V_125C.lib"
+> set LIB_PATH "/eda/xfab/XKIT/x_all/cadence/XFAB_Digital_Power_RefKit-cadence/v1_3_1/pdk/xh018/diglibs/D_CELLS_JIHD/v4_1/liberty_LPMOS/v4_1_1/PVT_1_80V_range/D_CELLS_JIHD_LPMOS_slow_1_62V_125C.lib"
 ```
 
 This will set the LIB_PATH variable used in load_design.script to the slow corner library for the D_CELLS JIHD library variant of the digital library for X-Fab 0.18um process. The design we will analyze was implemented in this process and library. 
@@ -379,7 +381,7 @@ Up to now we have been processing designs implemented in the X-Fab 0.18um proces
 
 In order to use a new process we will essentially need to do 2 things:
 
-1. Change the library path to use the file /cadence_pdk/AMS/AMS_410_ISR15/liberty/c35_1.8V/c35_CORELIB_WC.lib. This characterizes the slow corner of the core cells for the 1.8V variant of CMOS process.
+1. Change the library path to use the file /eda/AMS/AMS_410_ISR15/liberty/c35_1.8V/c35_CORELIB_WC.lib. This characterizes the slow corner of the core cells for the 1.8V variant of CMOS process.
 
 2. Change the load_design command to load the netlist contained in async_fifo/sta/in/async_fifo_0p35um.vg
 
