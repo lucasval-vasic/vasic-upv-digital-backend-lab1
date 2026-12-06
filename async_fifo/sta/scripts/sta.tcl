@@ -1,10 +1,10 @@
-set BLOCK_NAME "sync_fifo"
+set BLOCK_NAME "async_fifo"
 
 ## cell libs
 # X-FAB 0.18um
-set LIB_PATH "/cadence_pdk/xfab/XKIT/x_all/cadence/XFAB_Digital_Power_RefKit-cadence/v1_3_1/pdk/xh018/diglibs/D_CELLS_JIHD/v4_1/liberty_LPMOS/v4_1_1/PVT_1_80V_range/D_CELLS_JIHD_LPMOS_slow_1_62V_125C.lib"
+set LIB_PATH "/eda/xfab/XKIT/x_all/cadence/XFAB_Digital_Power_RefKit-cadence/v1_3_1/pdk/xh018/diglibs/D_CELLS_JIHD/v4_1/liberty_LPMOS/v4_1_1/PVT_1_80V_range/D_CELLS_JIHD_LPMOS_slow_1_62V_125C.lib"
 # AMS 0.35um
-#set LIB_PATH "/cadence_pdk/AMS/AMS_410_ISR15/liberty/c35_1.8V/c35_CORELIB_WC.lib"
+#set LIB_PATH "/eda/AMS/AMS_410_ISR15/liberty/c35_1.8V/c35_CORELIB_WC.lib"
 
 set REPORT_DIR "../rep"
 
@@ -68,7 +68,7 @@ source ../scripts/reports.tcl
 
 puts "STA completed"
 ###################################
-# If in interactive session, return to the Tempus prompt
-# If in batch session, return to the Linux prompt
+# If in interactive session leave uncommented to return to the Tempus prompt
+# If in batch session uncomment return to the Linux prompt
 ###################################
 #exit
